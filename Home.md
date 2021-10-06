@@ -76,7 +76,7 @@ Dengan menggunakan Tap Area dapat dengan mudah mengatur ukuran dan letak area ya
 
 ## 4. Technical Design
 ### 4.1. Class Diagram
-
+![Class Diagram (1)](https://user-images.githubusercontent.com/89561572/136246005-e7f0a533-6aca-4dfa-bfad-ecbdb27e42fc.png)
 
 ### 4.2. Activity Diagram
 ![Activity Diagram](https://user-images.githubusercontent.com/89561572/136225760-6fdfe531-0753-400a-803f-5d044d54094d.png)
