@@ -1,13 +1,12 @@
-# Technical Design Document
-# _Incremental Game_
+# Technical Design Document [_Incremental Game_]
 
-### Content version history
+# Content version history
 | Time | Ver | Author | Changes |
 | ------ | ------ | ------ | ------ |
 | 16-09-2021 | 0.0 | Farid | Initial Document |
 | 06-10-2021 | 1.0 | Farid | Penambahan fitur: save local dan cloud |
 
-## Table of Content
+# Table of Content
 * Content version history
 * Table of Content
 * 1 Introduction
@@ -25,7 +24,7 @@
   * 4.2. Activity Diagram
 
 
-## 1. Introduction
+# 1. Introduction
 Incremental Game merupakan game casual di mana player harus men tap atau menunggu untuk mendapatkan gold.
 
 ### 1.1	Purpose & Objective
@@ -39,15 +38,17 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 - Dapat meningkatkan level Resource
 - Mendapat achievement pada saat meningkatkan Resource
 
-## 2. Technical Overview
+# 2. Technical Overview
 ### 2.1. Target System Requirements
-Platform/OS: **Android 4.1 API level 16** \
-RAM: **512MB**
+**Platform/OS**: Android 4.1 API level 16 \
+**RAM**: 512MB
 
 ### 2.2. Tools Used
 | Users | Tool | Use |
 | ------ | ------ | ------ |
 | Prog | Unity | Ver 2018.3.3f1 |
+| Prog | Firebase SDK | 8.3.0 |
+| Prog | Visual Studio Code | Ver 1.61.2 |
 
 ### 2.3. Engines & Middleware
 Game ini akan dibuat dengan menggunakan Unity2D game engine.
@@ -65,7 +66,7 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine.
 Platform : **Android Mobile** \
 Programming Language : **C#**
 
-## 3. Technical Feature
+# 3. Technical Feature
 ### 3.1. Tap to collect Gold
 Player dapat men-tap area tertentu untuk mendapatkan gold.
 #### 3.1.1. Implementation 1 - Tap Area
@@ -74,9 +75,16 @@ Membuat game object Image sebagai tempat yang mencakup area yang dapat di-tap ol
 Dengan menggunakan Tap Area dapat dengan mudah mengatur ukuran dan letak area yang dapat di-tap oleh player.
 
 
-## 4. Technical Design
+# 4. Technical Design
 ### 4.1. Class Diagram
 ![Class Diagram (1)](https://user-images.githubusercontent.com/89561572/136246005-e7f0a533-6aca-4dfa-bfad-ecbdb27e42fc.png)
 
 ### 4.2. Activity Diagram
 ![Activity Diagram](https://user-images.githubusercontent.com/89561572/136225760-6fdfe531-0753-400a-803f-5d044d54094d.png)
+
+# 5. Administrative Data
+| Item | Value| Note |
+| ------ | ------ | ------ |
+| Google firebase account | johnrivelino@gmail.com | email akun firebase |
+| Project number | 228581408104 | nomor project firebase |
+| Project id | dilo---incremental-game-2b7b1 | id project firebase |
