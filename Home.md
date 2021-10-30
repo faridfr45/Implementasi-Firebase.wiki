@@ -80,7 +80,7 @@ Dengan menggunakan Tap Area dapat dengan mudah mengatur ukuran dan letak area ya
 ![Class Diagram (1)](https://user-images.githubusercontent.com/89561572/136246005-e7f0a533-6aca-4dfa-bfad-ecbdb27e42fc.png)
 
 ### 4.2. Activity Diagram
-![Activity Diagram](https://user-images.githubusercontent.com/89561572/136225760-6fdfe531-0753-400a-803f-5d044d54094d.png)
+![Activity Diagram](https://user-images.githubusercontent.com/89561572/139546625-1fb0143e-e298-45a4-8c84-33157fe4c65b.jpg)
 
 # 5. Administrative Data
 | Item | Value| Note |
